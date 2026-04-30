@@ -1,4 +1,12 @@
-## Hi there 👋
+## About me.
+
+Hi, I'm currently pursuing a Master's degree in Computer Science, building on a BSc in CS from VŠB – Technical University of Ostrava. I mostly program in Python, but have, as my repositories will show, explored quite a few other languages (Rust, C++, CUDA, Godot, Java, Kotlin, and whatever else caught my interest) across many types of projects. If you're wondering about all the [Torn City](https://www.torn.com/2531272) related projects, it's a browser game I play in my free time and enjoy making tools for.
+
+
+## My Projects 
+
+
+
 
 <!--
 **Llyfrs/Llyfrs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
